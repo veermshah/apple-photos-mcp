@@ -1,0 +1,48 @@
+{
+  "name": "photos-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "vercel-build": "node scripts/migrate.mjs && next build",
+    "device:create": "tsx scripts/device-create.ts",
+    "wipe": "tsx scripts/wipe.ts",
+    "smoke": "tsx scripts/smoke.ts"
+  },
+  "dependencies": {
+    "@better-auth/cimd": "1.7",
+    "@better-auth/mcp": "1.7",
+    "@better-auth/oauth-provider": "1.7",
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "@neondatabase/serverless": "^1.2.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "@vercel/blob": "*",
+    "better-auth": "1.7",
+    "drizzle-orm": "^0.45.4",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.0",
+    "@expo-google-fonts/inter": "*",
+    "@types/node": "^26.6.7",
+    "@types/react": "^19.3.1",
+    "drizzle-kit": "^0.31.11",
+    "tsx": "*",
+    "typescript": "^5.9.3",
+    "vite-tsconfig-paths": "^6.1.1",
+    "vitest": "^5.1.1"
+  }
+}

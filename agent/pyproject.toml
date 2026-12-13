@@ -1,0 +1,30 @@
+[project]
+name = "photos-sync"
+version = "0.1.0"
+description = "Read-only Apple Photos -> photos-mcp sync agent"
+requires-python = ">=3.12"
+dependencies = [
+  "osxphotos>=0.78",
+  "pillow>=11",
+  "pillow-heif>=0.20",
+  "pyobjc-framework-Vision",
+  "pyobjc-framework-Photos",
+  "pyobjc-framework-Quartz",
+  "pyobjc-framework-Cocoa",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+photos-sync = "photos_sync.cli:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["photos_sync"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

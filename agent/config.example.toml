@@ -1,0 +1,30 @@
+# photos-sync configuration.
+# Copy to ~/Library/Application Support/photos-sync/config.toml (or run `photos-sync init`),
+# or point PHOTOS_SYNC_CONFIG at another path.
+
+# Your deployment's origin. Env override: PHOTOS_SYNC_SERVER_URL (config.toml wins when both are set).
+server_url = "https://photos.example.com"
+
+# Your name exactly as tagged in Photos > People (used to rank "you're in it" photos).
+# me_person = "Your Name"
+
+# Photos in this album are never synced.
+excluded_album = "Not for Claude"
+
+# Optional: path to a non-default Photos library.
+# library_path = "/Users/you/Pictures/Photos Library.photoslibrary"
+
+sync_interval_s = 1800
+poll_interval_s = 30
+batch_size = 200
+# 0 = unlimited; set to backfill previews gradually.
+max_uploads_per_run = 0
+# Vercel Blob Hobby includes 2,000 writes/month. 0 = unlimited.
+monthly_preview_budget = 1800
+# Run Apple Vision OCR on photos without Photos-provided text.
+vision_ocr = true
+
+# Environment variables (not config keys):
+#   PHOTOS_SYNC_TOKEN      device token; overrides the Keychain (handy for testing)
+#   PHOTOS_SYNC_BUNDLE_ID  app bundle id / LaunchAgent label / Keychain service (default com.example.photos-sync)
+#   PHOTOS_SYNC_CONFIG     path to this file
