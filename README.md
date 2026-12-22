@@ -1,5 +1,9 @@
 # apple-photos-mcp
 
+[![apple-photos-mcp demo](media/demo.gif)](media/demo.mp4)
+
+[Watch the 24-second demo](media/demo.mp4)
+
 A self-hosted [MCP](https://modelcontextprotocol.io) server that lets Claude (claude.ai on web and phone, or Claude Code) search and look at **your** Apple Photos library: find photos, pick shots for a LinkedIn/X post, answer questions about receipts and documents, and answer "where was I on ...?".
 
 It has two parts:
